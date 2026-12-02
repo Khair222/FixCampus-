@@ -1,0 +1,6 @@
+/FixCampus/appsettings.json
+/FixCampus/koneksi.config
+/FixCampus/bin/
+/FixCampus/obj/
+.vs/
+*.user
